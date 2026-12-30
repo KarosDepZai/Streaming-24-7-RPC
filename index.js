@@ -31,9 +31,9 @@ client.on("ready", async () => {
     .setName("ᖽᐸａ𝑅Ｏ𝕊 ❄?")
     .setDetails(`ßα̂ყ ցισ̛̀ ɬὰ [${formatTime()}] 🔥`)
     .setStartTimestamp(Date.now())
-    .setAssetsLargeImage("1506663140522201089") 
+    .setAssetsLargeImage("son") 
     .setAssetsLargeText("I have fallen for you") 
-    .setAssetsSmallImage("1506884112722690048") 
+    .setAssetsSmallImage("baby") 
     .setAssetsSmallText("Im obsessed with you") 
     .addButton("‧₊˚.Profile ࿐壮", "https://karosdepzai.vercel.app")
     .addButton("‧₊˚.⊹xDiscord✧.*", "https://dsc.gg/congdongviet");
