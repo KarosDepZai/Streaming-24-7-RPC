@@ -24,7 +24,7 @@ client.on("ready", async () => {
   console.log(`${client.user.tag} - rich presence started!`); 
 
   const r = new Discord.RichPresence(client)
-    .setApplicationId("1505569255847100546")
+    .setApplicationId("1587626156654600456")
     .setType("PLAYING")
     .setURL("https://www.youtube.com/watch?v=oHg5SJYRHA0") 
     .setState("ɴᴏ ʀᴇᴘʟʏ = sʟᴇᴇᴘ 😪, ᴘʟᴀʏ ɢᴀᴍᴇ 🎮")
